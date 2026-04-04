@@ -296,7 +296,32 @@ public partial class QuanLyKhoHangQuanAoContext : DbContext
 
             entity.Property(e => e.TenThuongHieu).HasMaxLength(100);
         });
+        // === CHÈN ĐOẠN CODE CỦA BẠN VÀO ĐÂY ===
+        modelBuilder.Entity<ChucVu>().HasData(
+            new ChucVu { MaChucVu = 1, TenChucVu = "Quản trị viên" }
+        );
 
+        modelBuilder.Entity<NhanVien>().HasData(
+    new NhanVien
+    {
+        Id = 1,
+        HoTen = "Admin Hệ Thống",
+        Email = "admin@fpt.edu.vn",
+        MaChucVu = 1,
+        SoDienThoai = "0123456789" // THÊM DÒNG NÀY VÀO ĐÂY
+    }
+);
+
+        modelBuilder.Entity<TaiKhoanNhanVien>().HasData(
+            new TaiKhoanNhanVien
+            {
+                Id = 1,
+                TenDangNhap = "admin",
+                MatKhau = "123",
+                NhanVienId = 1,
+                TrangThai = "Hoạt động"
+            }
+        );
         OnModelCreatingPartial(modelBuilder);
     }
 

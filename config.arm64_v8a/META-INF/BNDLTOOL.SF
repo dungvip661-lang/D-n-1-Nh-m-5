@@ -1,0 +1,26 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA1-Digest-Manifest: wBHUuycpyiNR5x4pzJq1VUZpSVY=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA1-Digest: pRGfzOWoMJFVN5GPlsJ/6A+H7tE=
+
+Name: lib/arm64-v8a/libapplovin-native-crash-reporter.so
+SHA1-Digest: HTeVsTJ8LMFtN3Ag7Su1CpkFv8Q=
+
+Name: lib/arm64-v8a/libil2cpp.so
+SHA1-Digest: ctSnbIVbEV7THuSAZcM6W6cEvP0=
+
+Name: lib/arm64-v8a/libmain.so
+SHA1-Digest: ehPPspC4kA0eHIHEgqShT9F55+A=
+
+Name: lib/arm64-v8a/libunity.so
+SHA1-Digest: jDafZHzfv6tLEChQOa5HY9P5+Js=
+
+Name: lib/arm64-v8a/libunitycoherencenative.so
+SHA1-Digest: bRUSo7tmFWlR7p/ui2R0jzk8aBU=
+
+Name: stamp-cert-sha256
+SHA1-Digest: Bs40BvDZ1xrbgQrPTD2x5w/NfHQ=
+
